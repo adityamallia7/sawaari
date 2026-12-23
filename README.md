@@ -102,6 +102,17 @@ db_settings.example.py     template for your MySQL password (copy to db_settings
 email_settings.example.py  template for Gmail settings (copy to email_settings.py)
 ```
 
+## Running tests
+
+Install the development dependencies and run the automated suite from the project folder:
+
+```powershell
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+The map-service tests mock HTTP responses, so they do not call OpenStreetMap or OSRM. GitHub Actions runs the same suite on pushes to `main` and on pull requests.
+
 ## Notes
 
 - The free OpenStreetMap and OSRM servers allow about one request per second, which is fine for a demo but not for real traffic.
