@@ -108,6 +108,10 @@ email_settings.example.py  template for Gmail settings (copy to email_settings.p
 - Passwords are stored as plain text in the database. Hashing them (e.g. with bcrypt) is the next improvement.
 - This is a student project, not a production service.
 
+## License
+
+Released under the [MIT License](LICENSE): free to use, copy and modify, as long as the license notice is kept.
+
 ## Credits
 
 The core idea and the first version of this project were mine, from my Class 12 project. I knew the code needed
