@@ -1,0 +1,20 @@
+# --- secrets: NEVER upload these ---
+db_settings.py
+email_settings.py
+
+# --- local data and generated files ---
+receipts/
+route_map.html
+*.log
+
+# --- Python ---
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# --- editors / OS ---
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

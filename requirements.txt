@@ -1,0 +1,8 @@
+customtkinter
+tkintermapview
+mysql-connector-python
+requests
+folium
+pillow
+reportlab
+tabulate
